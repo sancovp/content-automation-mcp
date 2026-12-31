@@ -40,11 +40,9 @@ Quality Assurance → Recording → Video
 - Automation scales to all repos
 - Every test = one video
 
-## Installation (Coming Soon)
+## Installation
 
-```bash
-pip install content-automation-mcp
-```
+It can't be installed: this repository holds its description and no program yet.
 
 ### Claude Code Setup
 
